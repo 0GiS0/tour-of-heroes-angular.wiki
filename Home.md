@@ -4,7 +4,7 @@ El objetivo de este proyecto es mostrar, a través del ejemplo generado con el t
 
 <center>
 
-![Arquitectura inicial.png](https://github.com/0GiS0/tour-of-heroes/blob/main/images/Arquitectura%20inicial.png)
+[[images/arquitectura-inicial.png]]
 
 </center>
 
