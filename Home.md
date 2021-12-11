@@ -4,7 +4,7 @@ El objetivo de este proyecto es mostrar, a través del ejemplo generado con el t
 
 <center>
 
-![Arquitectura inicial.png](/images/Arquitectura%20inicial.png =600x)
+![Arquitectura inicial.png](/images/Arquitectura%20inicial.png)
 
 </center>
 
